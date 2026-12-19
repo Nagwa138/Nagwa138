@@ -2,10 +2,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Nagwa%20Ali&fontSize=76&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="banner" />
 
-<h2>Full-stack developer &nbsp;·&nbsp; Django &amp; Flutter on the software side &nbsp;·&nbsp; RS-485 on the hardware side</h2>
+<a href="mailto:nnnnali123@gmail.com">
+  <img src="https://img.shields.io/badge/%F0%9F%9F%A2_Open_to_Work-Senior_Full--stack_%2F_Backend_Engineer_%E2%80%A2_Remote_%2F_EMEA-10B981?style=for-the-badge" alt="open to work" />
+</a>
+
+<h2>Full-stack developer &nbsp;·&nbsp; Django, Laravel, Next.js &nbsp;·&nbsp; Go, Python, PHP &nbsp;·&nbsp; IoT &amp; AI-integrated systems</h2>
 
 <a href="https://www.linkedin.com/in/nagwa-ali-19703619a/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=780&height=50&lines=Shipping+across+the+whole+stack+%E2%80%94+hardware+to+cloud;Django+%E2%86%92+Go+migration+for+production+systems;Multi-industry%3A+HR%2C+healthcare%2C+IoT%2C+e-commerce%2C+ERP;AI-integrated+enterprise+apps+%28embedded+LLM+assistants%29" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=820&height=50&lines=Shipping+across+the+whole+stack+%E2%80%94+hardware+to+cloud;Django+%2F+Laravel+%2F+Next.js+in+production+for+many+industries;Django+%E2%86%92+Go+migration+for+hardware-backed+systems;AI-integrated+enterprise+apps+%28embedded+LLM+assistants%29" alt="typing" />
 </a>
 
 <br />
@@ -28,15 +32,15 @@ I ship across the whole stack and across many industries. I'm the person who wri
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Full--stack%20Engineering-36BCF7?style=for-the-badge&logo=stackblitz&logoColor=white" alt="full-stack" />
-<img src="https://img.shields.io/badge/IoT%20%26%20Hardware%20Integration-E74C3C?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="iot" />
-<img src="https://img.shields.io/badge/AI%20%2F%20LLM%20Integration-9C27B0?style=for-the-badge&logo=anthropic&logoColor=white" alt="ai" />
+<img src="https://img.shields.io/badge/Full--stack%20Engineering-36BCF7?style=for-the-badge&logo=stackblitz&logoColor=white" />
+<img src="https://img.shields.io/badge/IoT%20%26%20Hardware%20Integration-E74C3C?style=for-the-badge&logo=raspberrypi&logoColor=white" />
+<img src="https://img.shields.io/badge/AI%20%2F%20LLM%20Integration-9C27B0?style=for-the-badge&logo=anthropic&logoColor=white" />
 
 <br />
 
-<img src="https://img.shields.io/badge/Backend%20Architecture-2E8B57?style=for-the-badge&logo=serverless&logoColor=white" alt="backend" />
-<img src="https://img.shields.io/badge/Cross--platform%20Mobile-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="mobile" />
-<img src="https://img.shields.io/badge/REST%20%2F%20Realtime%20APIs-2088FF?style=for-the-badge&logo=postman&logoColor=white" alt="api" />
+<img src="https://img.shields.io/badge/Backend%20Architecture-2E8B57?style=for-the-badge&logo=serverless&logoColor=white" />
+<img src="https://img.shields.io/badge/Modern%20Web%20Frontend-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Cross--platform%20Mobile-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
 
 </div>
 
@@ -46,13 +50,13 @@ I ship across the whole stack and across many industries. I'm the person who wri
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Healthcare-F44336?style=flat-square&logo=redbull&logoColor=white" alt="healthcare" />
-<img src="https://img.shields.io/badge/Human%20Resources-4CAF50?style=flat-square&logoColor=white" alt="hr" />
-<img src="https://img.shields.io/badge/Smart%20Lockers%20%2F%20IoT-795548?style=flat-square&logoColor=white" alt="lockers" />
-<img src="https://img.shields.io/badge/E--commerce-FF9800?style=flat-square&logo=shopify&logoColor=white" alt="ecommerce" />
-<img src="https://img.shields.io/badge/ERP%20%26%20Accounting-607D8B?style=flat-square&logoColor=white" alt="erp" />
-<img src="https://img.shields.io/badge/Enterprise%20Dashboards-5C2D91?style=flat-square&logoColor=white" alt="dashboards" />
-<img src="https://img.shields.io/badge/AI%20Agents%20%26%20Tooling-9C27B0?style=flat-square&logo=anthropic&logoColor=white" alt="ai-tooling" />
+<img src="https://img.shields.io/badge/Healthcare-F44336?style=flat-square" />
+<img src="https://img.shields.io/badge/Human%20Resources-4CAF50?style=flat-square" />
+<img src="https://img.shields.io/badge/Smart%20Lockers%20%2F%20IoT-795548?style=flat-square" />
+<img src="https://img.shields.io/badge/E--commerce-FF9800?style=flat-square&logo=shopify&logoColor=white" />
+<img src="https://img.shields.io/badge/ERP%20%26%20Accounting-607D8B?style=flat-square" />
+<img src="https://img.shields.io/badge/Enterprise%20Dashboards-5C2D91?style=flat-square" />
+<img src="https://img.shields.io/badge/AI%20Agents%20%26%20Tooling-9C27B0?style=flat-square&logo=anthropic&logoColor=white" />
 
 </div>
 
@@ -64,76 +68,90 @@ I ship across the whole stack and across many industries. I'm the person who wri
 
 **Primary — daily driver**
 
-<img src="https://skillicons.dev/icons?i=python,django,php,laravel,symfony,flutter,dart,postgres" />
+<img src="https://skillicons.dev/icons?i=python,django,fastapi,php,laravel,nodejs,nextjs,react,flutter,dart,postgres,docker&perline=12" />
 
 **Fluent**
 
-<img src="https://skillicons.dev/icons?i=go,fastapi,flask,nodejs,js,mysql,redis,docker" />
+<img src="https://skillicons.dev/icons?i=go,flask,symfony,ts,js,tailwind,mysql,redis,sqlite,linux,git,nginx&perline=12" />
 
 **Also use**
 
-<img src="https://skillicons.dev/icons?i=html,css,sqlite,linux,git,nginx,bash,anthropic" />
+<img src="https://skillicons.dev/icons?i=html,css,bash,anthropic,github,vscode&perline=12" />
 
 </div>
 
 ---
 
-### Projects
+### Projects (NDA — architecture included)
+
+#### Smart Parcel Locker Platform &nbsp; <sub>_employer • NDA_</sub>
+
+Multi-tenant smart parcel-locker platform. Two Django backends (central VPC + on-site Mini-PC) driving physical cell boards over RS-485, Flutter dashboard + kiosk, offline-tolerant sync.
+
+```mermaid
+flowchart LR
+    DASH[Flutter Dashboard] -- HTTPS --> VPC
+    KIOS[Flutter Kiosk] -- HTTPS --> MPC
+    subgraph VPC["Central VPC (Django)"]
+        API1[REST API]
+        DB1[(Postgres)]
+        CEL[Celery + Redis]
+        API1 <--> DB1
+        CEL <--> DB1
+    end
+    subgraph MPC["On-site Mini-PC (Django)"]
+        API2[REST API]
+        DB2[(SQLite mirror)]
+        DRV[Serial driver]
+        API2 <--> DB2
+        API2 --> DRV
+    end
+    VPC <-- push/pull sync --> MPC
+    DRV -- RS-485 / FTDI --> HW[(Cell Control Board)]
+```
+
+My work spans the full stack: 7-byte RS-485 frame + CRC8 · offline-tolerant sync · bcrypt QR codes · multi-org billing. **Being rewritten in Go** with Ed25519-signed license + hardware fingerprint binding.
+
+`Django` `DRF` `Celery` `Flutter` `Postgres` `pyserial` `Go` *(in progress)*
+
+---
+
+#### HR Platform with Embedded AI Assistant &nbsp; <sub>_client • NDA_</sub>
+
+Full HR system with an LLM-powered assistant in the dashboard. Users ask in natural language (*"how much annual leave does finance have left?"*), get grounded, permission-aware answers from live data.
+
+```mermaid
+flowchart LR
+    U[User question] --> UI[Flutter UI]
+    UI --> API[Django API]
+    API --> PERM[Permission filter]
+    PERM --> LLM[LLM: NL → structured query]
+    LLM --> ORM[Django ORM]
+    ORM --> DB[(HR Postgres)]
+    DB --> ORM
+    ORM --> GND[Grounded answer builder]
+    GND --> API
+    API --> UI
+```
+
+`Django` `Flutter` `Postgres` `LLM API` · Includes a full Zoho People feature-gap analysis.
+
+---
+
+#### Public repos
 
 <div align="center">
+
 <a href="https://github.com/Nagwa138/claude-skills">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nagwa138&repo=claude-skills&theme=react&hide_border=true&bg_color=0D1117" />
 </a>
+<a href="https://github.com/Nagwa138/tracker">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nagwa138&repo=tracker&theme=react&hide_border=true&bg_color=0D1117" />
+</a>
+
 </div>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Smart Parcel Locker Platform** &nbsp; <sub>_employer • NDA_</sub>
-
-Multi-tenant parcel-locker platform. Two Django backends (VPC + on-site Mini-PC) driving physical cell boards over RS-485, Flutter dashboard + kiosk.
-
-`Django` `DRF` `Celery` `Flutter` `Postgres` `pyserial`
-
-7-byte RS-485 frame + CRC8 · offline-tolerant sync · bcrypt QR codes · multi-org billing. **Rewriting in Go.**
-
-</td>
-<td width="50%" valign="top">
-
-**HR Platform + Embedded AI Assistant** &nbsp; <sub>_client • NDA_</sub>
-
-Full HR system with an LLM-powered assistant in the dashboard. Natural-language queries grounded in live HR data, permission-aware.
-
-`Django` `Flutter` `Postgres` `LLM API`
-
-Includes a Zoho People feature-gap analysis.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[claude-skills](https://github.com/Nagwa138/claude-skills)** &nbsp; <sub>_public_</sub>
-
-Six Claude Code skills enforcing `/requirements → /plan → /develop → /test → /review → /verify-docs`. Numbered artifacts, zero drift.
-
-`Claude Code` `Markdown`
-
-</td>
-<td width="50%" valign="top">
-
-**tracker** &nbsp; <sub>_private • Go_</sub>
-
-Go CLI that auto-detects which project you're on across every app (editor, terminal, browser, AI chats). Idle-aware, single `.exe`.
-
-`Go` `Windows API` `JSON`
-
-</td>
-</tr>
-</table>
-
-**Also shipped** &nbsp;·&nbsp; clinic management · ERP / Daftra customization · multiple e-commerce storefronts · AI agents · enterprise dashboards.
+**Also shipped** &nbsp;·&nbsp; clinic management · ERP / Daftra customization · multiple e-commerce storefronts (Next.js + Django) · AI agents · enterprise dashboards.
 
 ---
 
@@ -152,9 +170,14 @@ Go CLI that auto-detects which project you're on across every app (editor, termi
 
 ---
 
-### Connect
+### Hire me
 
 <div align="center">
+
+Open to **Senior Full-stack / Backend Engineer** roles.
+Remote-first, timezone-friendly for **EMEA & Europe** · Available for full-time and contract.
+
+Strongest fits — teams building on **Python / Django**, **PHP / Laravel**, **Next.js / React**, **Flutter**, or **Go** &nbsp;·&nbsp; bonus if you work with hardware integration or embedded AI.
 
 <a href="mailto:nnnnali123@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" />
