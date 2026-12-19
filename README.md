@@ -20,7 +20,7 @@
 
 I ship across the whole stack and across many industries — **healthcare, HR, parcel lockers, e-commerce, accounting/ERP, AI tooling**. I'm comfortable moving between Django, Flutter, FastAPI, Node.js, PHP, and now Go — because the problem rarely cares which language solves it. I'm the person who writes the **serial-port driver**, the **Celery task** that schedules the physical hardware, AND the **admin UI** that monitors it — on the same project, in the same week.
 
-Currently porting a production parcel-locker backend from Django to Go, and building an embedded AI assistant into an HR platform.
+Currently working on a Django→Go migration for a production hardware-backed system, and building an embedded AI assistant into an HR platform.
 
 ---
 
@@ -57,17 +57,18 @@ Currently porting a production parcel-locker backend from Django to Go, and buil
 <tr>
 <td width="50%" valign="top">
 
-### IMBox Smart Locker &nbsp; <sub>_commercial • closed source_</sub>
+### Smart Parcel Locker Platform &nbsp; <sub>_employer project • NDA_</sub>
 
-A multi-tenant **smart parcel-locker platform**. Two Django backends (central VPC + on-site Mini-PC) driving physical cell boards over RS-485, Flutter dashboard + kiosk frontend.
+Multi-tenant **smart parcel-locker platform** built as part of a product team. Two Django backends (central VPC + on-site Mini-PC agent) driving physical cell boards over RS-485, with a Flutter dashboard and kiosk frontend.
 
-- 7-byte RS-485 frame protocol with CRC8
+My contributions span the whole stack:
+- 7-byte RS-485 frame protocol with CRC8 for physical cell control
 - Offline-tolerant sync — drops & pickups work without internet
 - Single-use courier + customer codes (bcrypt + QR)
-- Alarms, billing templates, multi-organization
+- Alarms, billing templates, multi-organization support
 
 **Stack** &nbsp;·&nbsp; Django + DRF + Celery · Flutter · Postgres · Daphne · pyserial
-**Status** &nbsp;·&nbsp; Currently being rewritten in Go
+**Current work** &nbsp;·&nbsp; Full rewrite to Go for single-binary deployment and stronger IP protection
 
 </td>
 <td width="50%" valign="top">
