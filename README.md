@@ -112,6 +112,8 @@ flowchart LR
 
 My work spans the full stack: 7-byte RS-485 frame + CRC8 · offline-tolerant sync · bcrypt QR codes · multi-org billing. **Being rewritten in Go** with Ed25519-signed license + hardware fingerprint binding.
 
+**Beyond engineering** — co-lead technical product walkthroughs and architecture demos for **international partners and prospective clients** alongside engineering management. Translate the system (Django, Mini-PC, RS-485 board) into end-user outcomes stakeholders can act on.
+
 `Django` `DRF` `Celery` `Flutter` `Postgres` `pyserial` `Go` *(in progress)*
 
 ---
