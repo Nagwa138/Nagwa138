@@ -20,6 +20,18 @@
 
 </div>
 
+<img src="https://raw.githubusercontent.com/trinib/trinib/snake/github-snake.svg" alt="divider" width="100%" height="2" />
+
+### Currently Building
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/In_Progress-Django%20%E2%86%92%20Go%20migration%20(hardware--backed%20system)-36BCF7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Shipping-HR%20Platform%20with%20embedded%20AI%20assistant-9C27B0?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Open%20Source-claude--skills%20%2F%20tracker-181717?style=for-the-badge&logo=github&logoColor=white" />
+
+</div>
+
 ---
 
 ### About
@@ -157,12 +169,26 @@ flowchart LR
 
 ---
 
+### Contribution snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nagwa138/Nagwa138/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nagwa138/Nagwa138/output/github-snake.svg" />
+  <img alt="contribution snake eating my green squares" src="https://raw.githubusercontent.com/Nagwa138/Nagwa138/output/github-snake-dark.svg" />
+</picture>
+
+</div>
+
+---
+
 ### Stats
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=Nagwa138&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=react&bg_color=0D1117&icon_color=36BCF7&title_color=36BCF7" height="180" />
-<img src="https://streak-stats.demolab.com/?user=Nagwa138&theme=react&hide_border=true&background=0D1117&stroke=36BCF7&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7" height="180" />
+<img src="https://streak-stats.demolab.com/?user=Nagwa138&theme=react&hide_border=true&background=0D1117&stroke=36BCF7&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7&date_format=M%20j%5B%2C%20Y%5D" height="180" />
 
 <br />
 
