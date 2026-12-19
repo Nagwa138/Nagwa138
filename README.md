@@ -1,9 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Nagwa%20Ali&fontSize=76&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-stack%20%E2%80%A2%20IoT%20%E2%80%A2%20AI-integrated%20systems&descAlignY=58&descAlign=50&descSize=18" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Nagwa%20Ali&fontSize=76&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="banner" />
+
+<h2>Full-stack developer &nbsp;·&nbsp; Django &amp; Flutter on the software side &nbsp;·&nbsp; RS-485 on the hardware side</h2>
 
 <a href="https://www.linkedin.com/in/nagwa-ali-19703619a/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=36BCF7&center=true&vCenter=true&width=760&height=50&lines=Full-stack+developer+shipping+across+the+whole+stack;Django+%E2%86%92+Go+migration+for+production+systems;Hardware+%E2%86%92+kiosk+%E2%86%92+cloud%2C+same+day;AI-integrated+enterprise+apps+%28HR%2C+clinic%2C+ERP%29" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=780&height=50&lines=Shipping+across+the+whole+stack+%E2%80%94+hardware+to+cloud;Django+%E2%86%92+Go+migration+for+production+systems;Multi-industry%3A+HR%2C+healthcare%2C+IoT%2C+e-commerce%2C+ERP;AI-integrated+enterprise+apps+%28embedded+LLM+assistants%29" alt="typing" />
 </a>
 
 <br />
