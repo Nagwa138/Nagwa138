@@ -28,13 +28,13 @@ Currently porting a production parcel-locker backend from Django to Go, and buil
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,fastapi,flask,go,dart,flutter,nodejs,php,html,css,js&perline=12" />
+<img src="https://skillicons.dev/icons?i=python,django,fastapi,flask,php,laravel,symfony,go,nodejs,dart,flutter,js&perline=12" />
 <br />
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,docker,linux,git,github,vscode,bash,nginx,anthropic&perline=12" />
+<img src="https://skillicons.dev/icons?i=html,css,postgres,mysql,sqlite,redis,docker,linux,git,nginx,bash,anthropic&perline=12" />
 
 </div>
 
-**Backend** &nbsp;·&nbsp; Python (Django / DRF / Celery / Channels), FastAPI, Node.js, PHP, Go
+**Backend** &nbsp;·&nbsp; Python (Django / DRF / Celery / Channels), FastAPI, PHP (Laravel, Symfony), Node.js, Go
 **Frontend** &nbsp;·&nbsp; Flutter (web / Android / iOS / desktop), HTML, CSS, server-side templates
 **Data & infra** &nbsp;·&nbsp; PostgreSQL, MySQL, SQLite, Redis, Docker, Docker Compose, WebSockets
 **Hardware / IoT** &nbsp;·&nbsp; RS-485 over FTDI, custom frame protocols + CRC, kiosk deployments on Ubuntu Mini-PCs
